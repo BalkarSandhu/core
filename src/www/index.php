@@ -62,11 +62,7 @@ if (isset($config['trigger_initial_wizard']) || isset($_GET['wizard_done'])):
           <section class="col-xs-12">
             <div class="content-box" style="padding: 20px;">
               <div class="table-responsive">
-  <?php if (get_themed_filename('/images/default-logo.svg', true)): ?>
-                <img src="<?= cache_safe(get_themed_filename('/images/default-logo.svg')) ?>" border="0" alt="logo" style="max-width:380px;" />
-  <?php else: ?>
                 <img src="<?= cache_safe(get_themed_filename('/images/default-logo.png')) ?>" border="0" alt="logo" style="max-width:380px;" />
-  <?php endif ?>
                 <br />
                 <div class="content-box-main" style="padding-bottom:0px;">
                   <?php

@@ -1,10 +1,10 @@
 <?xml version="1.0"?>
 <opnsense>
   <trigger_initial_wizard/>
-  <theme>opnsense</theme>
+  <theme>dadhwal</theme>
   <system>
     <optimization>normal</optimization>
-    <hostname>OPNsense</hostname>
+    <hostname>Dadhwal</hostname>
     <domain>localdomain</domain>
     <dnsallowoverride>1</dnsallowoverride>
     <group>
